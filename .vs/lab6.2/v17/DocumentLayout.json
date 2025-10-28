@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\lab6.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AD3EBE-88D4-F1A3-1CA7-7DB0670FCB31}|UnitTest6.2\\UnitTest6.2.vcxproj|C:\\Student\\lab6.2\\UnitTest6.2\\UnitTest6.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A7AD3EBE-88D4-F1A3-1CA7-7DB0670FCB31}|UnitTest6.2\\UnitTest6.2.vcxproj|solutionrelative:UnitTest6.2\\UnitTest6.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D8286DC-0DD5-4A74-92AF-F4B7837AE4D0}|lab6.2\\lab6.2.vcxproj|C:\\Student\\lab6.2\\lab6.2\\lab6.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6D8286DC-0DD5-4A74-92AF-F4B7837AE4D0}|lab6.2\\lab6.2.vcxproj|solutionrelative:lab6.2\\lab6.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest6.2.cpp",
+              "DocumentMoniker": "C:\\Student\\lab6.2\\UnitTest6.2\\UnitTest6.2.cpp",
+              "RelativeDocumentMoniker": "UnitTest6.2\\UnitTest6.2.cpp",
+              "ToolTip": "C:\\Student\\lab6.2\\UnitTest6.2\\UnitTest6.2.cpp",
+              "RelativeToolTip": "UnitTest6.2\\UnitTest6.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-28T16:34:06.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab6.2.cpp",
+              "DocumentMoniker": "C:\\Student\\lab6.2\\lab6.2\\lab6.2.cpp",
+              "RelativeDocumentMoniker": "lab6.2\\lab6.2.cpp",
+              "ToolTip": "C:\\Student\\lab6.2\\lab6.2\\lab6.2.cpp",
+              "RelativeToolTip": "lab6.2\\lab6.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-28T16:01:52.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
